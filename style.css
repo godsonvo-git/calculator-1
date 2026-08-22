@@ -45,6 +45,7 @@ button{
     background-color: #4d4d4d;
     font-size: 30px;
     transition: background-color 0.2s ease;
+    cursor: pointer;
 }
 .orange{
     background-color: #fe9f1a;
@@ -54,4 +55,8 @@ button{
 }
 button:hover{
     background-color: #727272;
+}
+button:active{
+    transform: scale(0.97) translateY(2px);
+    transition: transform 0.05s ease-in;
 }
