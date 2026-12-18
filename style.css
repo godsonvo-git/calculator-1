@@ -28,7 +28,9 @@ body{
     border: none;
     border-radius: 0;
     background-color: #333333;
-
+    color: white;
+    font-size: 50px;
+    text-align: right;
 }
 
 .keys{
